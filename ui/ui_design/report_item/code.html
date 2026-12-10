@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report an Item — MilGaya</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A35F3E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#8C4E31',
+        'terracotta': '#B97857',
+        'warm-accent': '#9B795F',
+        'soft-highlight': '#D5BBA5',
+        'primary-container': '#F5EAE3',
+        'on-primary-container': '#6D3A22',
+        'secondary': '#34312E',
+        'on-secondary': '#FFFFFF',
+        'background': '#FAF8F4',
+        'on-background': '#34312E',
+        'surface': '#FAF8F4',
+        'on-surface': '#34312E',
+        'surface-container': '#FFFFFF',
+        'surface-secondary': '#F0EDE7',
+        'on-surface-variant': '#6B6159',
+        'on-surface-muted': '#6E645C',
+        'border': '#E7E1D8',
+        'border-strong': '#D5BBA5',
+        'success': '#5E6D4E',
+        'on-success': '#FFFFFF',
+        'success-container': '#EFF3EA',
+        'on-success-container': '#3B4730',
+        'warning': '#9B6A2F',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FBF3E6',
+        'on-warning-container': '#6D481C',
+        'error': '#A6443A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FAECEA',
+        'on-error-container': '#7A2E26',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'editorial': ['"Instrument Serif"', 'sans-serif'],
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Grotesk"', 'monospace'],
+      },
+      fontSize: {
+        'editorial-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'editorial-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'display-sm': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.03em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Top Navigation Bar -->
+  <header class="bg-surface border-b border-border sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="../home/Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="9" fill="#A35F3E"></rect>
+          <path d="M14 6.5C10.96 6.5 8.5 8.96 8.5 12C8.5 16.12 14 21.5 14 21.5C14 21.5 19.5 16.12 19.5 12C19.5 8.96 17.04 6.5 14 6.5Z" stroke="#FFFFFF" stroke-width="1.75" stroke-linejoin="round"></path>
+          <circle cx="14" cy="12" r="2" fill="#D5BBA5"></circle>
+        </svg>
+        <div class="flex items-baseline gap-0.5">
+          <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">Mil</span><span class="font-editorial italic text-headline-md text-primary" data-design-text-token="headline-md">Gaya</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center bg-surface-secondary border border-border rounded-full p-1 gap-1">
+        <a href="../home/Home.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Home</span>
+        </a>
+        <a href="../explore/Explore.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Explore Items</span>
+        </a>
+        <a href="../home/Home.html#how-it-works" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">How It Works</span>
+        </a>
+        <a href="../my-dashboard/MyDashboard.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">My Dashboard</span>
+        </a>
+        <a href="../claims-management/ClaimsManagement.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Claims</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="../my-dashboard/MyDashboard.html" class="hidden sm:inline-flex font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Sign In</a>
+        <a href="../report-item/ReportItem.html" aria-current="page" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="w-fit inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Report an Item</span>
+        </a>
+        <button type="button" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-border bg-surface-container text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-border bg-surface-container px-4 py-3">
+      <nav aria-label="Mobile" class="flex flex-wrap gap-2">
+        <a href="../home/Home.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Home</a>
+        <a href="../explore/Explore.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Explore Items</a>
+        <a href="../home/Home.html#how-it-works" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">How It Works</a>
+        <a href="../my-dashboard/MyDashboard.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">My Dashboard</a>
+        <a href="../claims-management/ClaimsManagement.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Claims</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
+
+    <div>
+      <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">New Listing</span>
+      <h1 class="font-headline text-headline-lg text-on-surface mt-1" data-design-text-token="headline-lg">
+        Report a <span class="font-editorial italic font-normal text-primary">Lost or Found</span> Item
+      </h1>
+      <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">Share clear item details so MilGaya can surface potential matches while keeping your contact info private.</p>
+    </div>
+
+    <form class="bg-surface-container border border-border rounded-md p-6 sm:p-8 flex flex-col gap-6">
+
+      <!-- Lost / Found Selector -->
+      <fieldset class="flex flex-col gap-2">
+        <legend class="font-label text-label-md text-on-surface mb-1" data-design-text-token="label-md">Report Type</legend>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" role="radiogroup">
+          <label class="cursor-pointer">
+            <input type="radio" name="reportType" value="lost" checked class="peer sr-only">
+            <div class="p-3.5 rounded border border-border bg-surface peer-checked:border-primary peer-checked:bg-primary-container flex items-center gap-3 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-error" aria-hidden="true">search</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">I Lost Something</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Check for matches with found reports</span>
+              </div>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="reportType" value="found" class="peer sr-only">
+            <div class="p-3.5 rounded border border-border bg-surface peer-checked:border-primary peer-checked:bg-primary-container flex items-center gap-3 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">volunteer_activism</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">I Found Something</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Help return it to the verified owner</span>
+              </div>
+            </div>
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Form Fields -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 sm:col-span-2">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Item title</span>
+          <input type="text" placeholder="e.g. Black Leather Wallet, Samsung Galaxy S23" value="Black Leather Wallet" class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Category</span>
+          <select class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="wallets" selected>Wallets &amp; Accessories</option>
+            <option value="electronics">Electronics</option>
+            <option value="documents">Documents &amp; IDs</option>
+            <option value="bags">Bags &amp; Luggage</option>
+            <option value="keys">Keys</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Colour</span>
+          <input type="text" placeholder="e.g. Black, Warm Brown, Silver" value="Black" class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+
+        <label class="flex flex-col gap-1.5 sm:col-span-2">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Description</span>
+          <textarea rows="3" placeholder="Describe distinguishing marks or brand (avoid sharing full CNIC or card numbers)..." class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary">Slim bifold leather wallet with subtle edge stitching. Contained a university transit card and receipts.</textarea>
+        </label>
+      </div>
+
+      <!-- Location & Date -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">City</span>
+          <select class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="rawalpindi" selected>Rawalpindi</option>
+            <option value="islamabad">Islamabad</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Area</span>
+          <input type="text" placeholder="e.g. Saddar, G-10, Blue Area" value="Saddar Metro Station" class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Approximate date</span>
+          <input type="date" value="2026-12-05" class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+      </div>
+
+      <!-- Optional Photograph Upload -->
+      <div class="flex flex-col gap-1.5">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Optional photograph upload</span>
+        <label class="border border-dashed border-border-strong rounded bg-surface p-5 flex flex-col items-center justify-center text-center gap-1.5 cursor-pointer hover:border-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[24px] text-on-surface-muted" aria-hidden="true">add_a_photo</span>
+          <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Upload an item photo</span>
+          <span class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">JPG or PNG up to 5MB</span>
+          <input type="file" accept="image/*" class="sr-only">
+        </label>
+      </div>
+
+      <!-- Compact Capsule Form Actions -->
+      <div class="pt-4 border-t border-border flex flex-wrap items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Matches are checked automatically upon submission.</p>
+        <div class="flex items-center gap-3">
+          <a href="../explore/Explore.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-fit inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-surface-secondary text-on-surface border border-border hover:border-border-strong transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Cancel</span>
+          </a>
+          <a href="../potential-matches/PotentialMatches.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-fit inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Submit Report</span>
+          </a>
+        </div>
+      </div>
+
+    </form>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-container border-t border-border mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-headline text-title-sm text-on-surface" data-design-text-token="title-sm">Mil<span class="font-editorial italic text-primary">Gaya</span></span>
+        <span class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">— Lost &amp; Found, Reconnected. Rawalpindi &amp; Islamabad.</span>
+      </div>
+      <nav aria-label="Footer" class="flex flex-wrap items-center gap-5">
+        <a href="../explore/Explore.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Explore Items</a>
+        <a href="../report-item/ReportItem.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Report an Item</a>
+        <a href="../my-dashboard/MyDashboard.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">My Dashboard</a>
+        <a href="../claims-management/ClaimsManagement.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Claims</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+</body></html>

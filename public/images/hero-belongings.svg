@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F0EDE7"/>
+  <circle cx="400" cy="300" r="220" fill="#FAF8F4" stroke="#E7E1D8" stroke-width="2"/>
+  <circle cx="400" cy="300" r="160" fill="#F5EAE3" opacity="0.5"/>
+  <!-- Wallet -->
+  <rect x="170" y="190" width="160" height="110" rx="14" fill="#34312E"/>
+  <rect x="170" y="218" width="160" height="6" fill="#6B6159"/>
+  <rect x="275" y="228" width="55" height="34" rx="6" fill="#B97857"/>
+  <circle cx="294" cy="245" r="5" fill="#FAF8F4"/>
+  <!-- Smartphone -->
+  <rect x="355" y="135" width="120" height="220" rx="18" fill="#34312E" stroke="#6B6159" stroke-width="3"/>
+  <rect x="367" y="155" width="96" height="176" rx="8" fill="#FAF8F4"/>
+  <circle cx="415" cy="145" r="3" fill="#81766D"/>
+  <rect x="387" y="205" width="56" height="56" rx="28" fill="#F5EAE3"/>
+  <path d="M415 217C407.82 217 402 222.82 402 230C402 239.75 415 251 415 251C415 251 428 239.75 428 230C428 222.82 422.18 217 415 217Z" fill="#A35F3E"/>
+  <circle cx="415" cy="230" r="4" fill="#FAF8F4"/>
+  <!-- Key -->
+  <circle cx="545" cy="220" width="60" height="60" r="28" fill="none" stroke="#9B795F" stroke-width="10"/>
+  <rect x="570" y="214" width="75" height="12" rx="4" fill="#9B795F"/>
+  <rect x="615" y="226" width="10" height="16" rx="2" fill="#9B795F"/>
+  <rect x="633" y="226" width="10" height="12" rx="2" fill="#9B795F"/>
+  <!-- Watch -->
+  <rect x="240" y="340" width="44" height="120" rx="10" fill="#9B795F"/>
+  <circle cx="262" cy="400" r="34" fill="#FFFFFF" stroke="#34312E" stroke-width="5"/>
+  <path d="M262 380V400L275 408" stroke="#A35F3E" stroke-width="3" stroke-linecap="round"/>
+  <!-- ID Card -->
+  <rect x="355" y="380" width="180" height="110" rx="12" fill="#FFFFFF" stroke="#D5BBA5" stroke-width="2"/>
+  <rect x="373" y="400" width="44" height="54" rx="6" fill="#F0EDE7"/>
+  <circle cx="395" cy="420" r="10" fill="#B97857"/>
+  <rect x="430" y="404" width="84" height="10" rx="4" fill="#34312E"/>
+  <rect x="430" y="424" width="64" height="8" rx="4" fill="#81766D"/>
+  <rect x="430" y="442" width="74" height="8" rx="4" fill="#D5BBA5"/>
+</svg>

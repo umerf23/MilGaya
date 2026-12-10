@@ -1,0 +1,289 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Item Details — MilGaya</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A35F3E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#8C4E31',
+        'terracotta': '#B97857',
+        'warm-accent': '#9B795F',
+        'soft-highlight': '#D5BBA5',
+        'primary-container': '#F5EAE3',
+        'on-primary-container': '#6D3A22',
+        'secondary': '#34312E',
+        'on-secondary': '#FFFFFF',
+        'background': '#FAF8F4',
+        'on-background': '#34312E',
+        'surface': '#FAF8F4',
+        'on-surface': '#34312E',
+        'surface-container': '#FFFFFF',
+        'surface-secondary': '#F0EDE7',
+        'on-surface-variant': '#6B6159',
+        'on-surface-muted': '#6E645C',
+        'border': '#E7E1D8',
+        'border-strong': '#D5BBA5',
+        'success': '#5E6D4E',
+        'on-success': '#FFFFFF',
+        'success-container': '#EFF3EA',
+        'on-success-container': '#3B4730',
+        'warning': '#9B6A2F',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FBF3E6',
+        'on-warning-container': '#6D481C',
+        'error': '#A6443A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FAECEA',
+        'on-error-container': '#7A2E26',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'editorial': ['"Instrument Serif"', 'sans-serif'],
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Grotesk"', 'monospace'],
+      },
+      fontSize: {
+        'editorial-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'editorial-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'display-sm': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.03em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Top Navigation Bar -->
+  <header class="bg-surface border-b border-border sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="../home/Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="9" fill="#A35F3E"></rect>
+          <path d="M14 6.5C10.96 6.5 8.5 8.96 8.5 12C8.5 16.12 14 21.5 14 21.5C14 21.5 19.5 16.12 19.5 12C19.5 8.96 17.04 6.5 14 6.5Z" stroke="#FFFFFF" stroke-width="1.75" stroke-linejoin="round"></path>
+          <circle cx="14" cy="12" r="2" fill="#D5BBA5"></circle>
+        </svg>
+        <div class="flex items-baseline gap-0.5">
+          <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">Mil</span><span class="font-editorial italic text-headline-md text-primary" data-design-text-token="headline-md">Gaya</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center bg-surface-secondary border border-border rounded-full p-1 gap-1">
+        <a href="../home/Home.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Home</span>
+        </a>
+        <a href="../explore/Explore.html" aria-current="page" class="px-3.5 py-1.5 rounded-full bg-secondary text-on-secondary transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Explore Items</span>
+        </a>
+        <a href="../home/Home.html#how-it-works" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">How It Works</span>
+        </a>
+        <a href="../my-dashboard/MyDashboard.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">My Dashboard</span>
+        </a>
+        <a href="../claims-management/ClaimsManagement.html" class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Claims</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="../my-dashboard/MyDashboard.html" class="hidden sm:inline-flex font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Sign In</a>
+        <a href="../report-item/ReportItem.html" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="w-fit inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Report an Item</span>
+        </a>
+        <button type="button" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-border bg-surface-container text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-border bg-surface-container px-4 py-3">
+      <nav aria-label="Mobile" class="flex flex-wrap gap-2">
+        <a href="../home/Home.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Home</a>
+        <a href="../explore/Explore.html" aria-current="page" class="px-3 py-1.5 rounded-full bg-secondary text-on-secondary font-label text-label-md" data-design-text-token="label-md">Explore Items</a>
+        <a href="../home/Home.html#how-it-works" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">How It Works</a>
+        <a href="../my-dashboard/MyDashboard.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">My Dashboard</a>
+        <a href="../claims-management/ClaimsManagement.html" class="px-3 py-1.5 rounded-full bg-surface-secondary text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Claims</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
+
+    <div class="flex items-center justify-between gap-4">
+      <a href="../explore/Explore.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-md">Back to Explore Items</span>
+      </a>
+      <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">REPORT #MG-2048</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Large Item Photograph -->
+      <div class="lg:col-span-6 bg-surface-container border border-border rounded-md p-3">
+        <div class="aspect-[4/3] w-full rounded bg-surface-secondary overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjJLsDmkQ1_ge0ZRHOfjTOY6NqWweYZBvzTgha0NsoNnBNB9m5xGUX1XN7aOm3PQapMSwxh0fFwliuLGSMZbV1voadHJYpgTKH4Kmj4Dcsp6rlgkXhG9MaB4dUQJu51g7alV8xEF-PucNAac7Ne44CkKhsc3Lvky_BuRiVFCOKZWZR2QeFCcIHInsCEZ5EqaXMnYnQrLKHm4VeK_9a8slSF-g8lCkgIvtNQmsmdqldqy6gLY7Dn513Te7YnAU5" alt="Samsung Galaxy Phone in matte charcoal case" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <!-- Item Details & Actions -->
+      <div class="lg:col-span-6 bg-surface-container border border-border rounded-md p-6 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span data-component-id="badge-found" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-3 py-0.5 rounded-full bg-success-container text-on-success-container">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Found</span>
+          </span>
+          <span data-component-id="badge-match" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container">
+            <span class="font-label text-label-md" data-design-text-token="label-md">1 Potential Match</span>
+          </span>
+        </div>
+
+        <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Samsung Galaxy Phone</h1>
+
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Found near the main entrance of Saudi Pak Tower in Blue Area. The phone has a matte charcoal protective case and is safely held at the reception desk.
+        </p>
+
+        <dl class="grid grid-cols-2 gap-4 py-4 border-y border-border">
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Category</dt>
+            <dd class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Electronics</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Colour</dt>
+            <dd class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Charcoal Black</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">City &amp; area</dt>
+            <dd class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Blue Area, Islamabad</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Approximate date</dt>
+            <dd class="font-title text-title-sm text-on-surface tabular-nums" data-design-text-token="title-sm">04 Dec 2026</dd>
+          </div>
+        </dl>
+
+        <!-- Potential Match Summary -->
+        <div class="p-4 rounded bg-surface-secondary border border-border flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-md text-on-primary-container" data-design-text-token="label-md">Suggested Match</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Matches a lost phone report in Blue Area (04 Dec).</span>
+          </div>
+          <a href="../potential-matches/PotentialMatches.html" class="w-fit shrink-0 font-label text-label-md text-on-primary-container hover:underline" data-design-text-token="label-md">View match</a>
+        </div>
+
+        <!-- Capsule Pill Actions -->
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button type="button" onclick="document.getElementById(&#39;claim-dialog&#39;).showModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-fit inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Claim This Item</span>
+          </button>
+          <a href="../potential-matches/PotentialMatches.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-fit inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-surface-secondary text-on-surface border border-border hover:border-border-strong transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Compare Matches</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Claim Modal -->
+    <dialog id="claim-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="claim-title" class="rounded-md border border-border bg-surface-container p-6 max-w-md w-full backdrop:bg-secondary/40">
+      <header class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <h2 id="claim-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Submit Ownership Claim</h2>
+          <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">Share a private detail only the owner knows.</p>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;claim-dialog&#39;).close()" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-on-surface-muted hover:bg-surface-secondary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <form class="flex flex-col gap-4">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Verification message</span>
+          <textarea rows="3" placeholder="Describe the lock-screen wallpaper or last 4 digits of IMEI..." class="w-full rounded border border-border bg-surface px-3 py-2 font-body text-body-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+        </label>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="document.getElementById(&#39;claim-dialog&#39;).close()" class="w-fit px-4 py-2 rounded-full border border-border bg-surface-secondary text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Cancel</span>
+          </button>
+          <a href="../claims-management/ClaimsManagement.html" class="w-fit px-5 py-2 rounded-full bg-primary text-on-primary hover:bg-primary-hover">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Submit Claim</span>
+          </a>
+        </div>
+      </form>
+    </dialog>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-container border-t border-border mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-headline text-title-sm text-on-surface" data-design-text-token="title-sm">Mil<span class="font-editorial italic text-primary">Gaya</span></span>
+        <span class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">— Lost &amp; Found, Reconnected. Rawalpindi &amp; Islamabad.</span>
+      </div>
+      <nav aria-label="Footer" class="flex flex-wrap items-center gap-5">
+        <a href="../explore/Explore.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Explore Items</a>
+        <a href="../report-item/ReportItem.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Report an Item</a>
+        <a href="../my-dashboard/MyDashboard.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">My Dashboard</a>
+        <a href="../claims-management/ClaimsManagement.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Claims</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+</body></html>
